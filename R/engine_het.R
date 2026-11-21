@@ -133,9 +133,11 @@ het_main <- function(y, d, p, B, S, Z, K, vcov = "hc3", monotonize = TRUE, funsZ
     prof <- NULL
     if (!is.null(prof_Z) && !is.null(m1)) {
         Gam <- (m1 - m0) + d * (y - m1) / p - (1 - d) * (y - m0) / (1 - p)
-        pf <- het_wls(Gam, cbind(1, prof_Z), rep(1, n), vcov)
-        prof <- cbind(est = pf$b, se = pf$se, p = 2 * stats::pnorm(-abs(pf$b / pf$se)))
-        rownames(prof) <- c("(Intercept)", colnames(prof_Z))
+        # an indicator of a rare category can be constant in the estimation half of a split: leave it out of that split's regression (NA) instead of failing
+        ok <- apply(prof_Z, 2, stats::sd) > 0
+        pf <- het_wls(Gam, cbind(1, prof_Z[, ok, drop = FALSE]), rep(1, n), vcov)
+        prof <- matrix(NA_real_, ncol(prof_Z) + 1, 3, dimnames = list(c("(Intercept)", colnames(prof_Z)), c("est", "se", "p")))
+        prof[c(TRUE, ok), ] <- cbind(est = pf$b, se = pf$se, p = 2 * stats::pnorm(-abs(pf$b / pf$se)))
     }
     list(blp = blp, gates = gates, gates_diff = gates_diff, lambda = lambda, lambda_bar = lambda_bar, clan = clan, policy = pol, rate = rt, profile = prof)
 }
