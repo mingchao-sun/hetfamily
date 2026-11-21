@@ -26,7 +26,7 @@ hetpolicyClass <- R6::R6Class(
             vb <- self$results$val
             what <- c(gain_none = "Gain from the rule compared with treating nobody", gain_all = "Gain from the rule compared with treating everybody", ate = "Average effect of the treatment (for reference)")
             for (i in seq_along(what)) vb$addRow(rowKey = i, values = c(list(what = unname(what[i])), het_row(pv[names(what)[i], ], stat)))
-            vb$addRow(rowKey = 4, values = list(what = "Share of units the rule treats", est = pv["share", "est"], se = NaN, lo = NaN, hi = NaN, p = NaN))
+            vb$addRow(rowKey = 4, values = nonan(list(what = "Share of units the rule treats", est = pv["share", "est"], se = NaN, lo = NaN, hi = NaN, p = NaN)))
             vb$setNote("a", sprintf("Learner: %s. Value in outcome units per unit of the population, net of the cost of %s per treated unit. The rule is learned on one part of the sample and evaluated with doubly robust scores on the other part; medians over %d splits.", unname(lab[use]), het_fmt(o$cost, 3), o$nsplit))
             notes <- sprintf("%d units (%d treated with '%s', %d control with '%s').", pp$n, pp$n1, pp$trt, pp$n0, pp$ctl)
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))

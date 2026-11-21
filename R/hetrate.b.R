@@ -30,7 +30,7 @@ hetrateClass <- R6::R6Class(
             tb <- self$results$toc
             for (j in seq_along(show)) {
                 qq <- q[show[j]]
-                tb$addRow(rowKey = j, values = if (abs(qq - 1) < 1e-9) list(q = qq, est = 0, se = NaN, lo = NaN, hi = NaN, p = NaN) else c(list(q = qq), het_row(rt[paste0("q", qq), ], stat)))
+                tb$addRow(rowKey = j, values = nonan(if (abs(qq - 1) < 1e-9) list(q = qq, est = 0, se = NaN, lo = NaN, hi = NaN, p = NaN) else c(list(q = qq), het_row(rt[paste0("q", qq), ], stat))))
             }
             tb$setNote("a", "TOC(q): the average effect of the top share q of the units (ranked by predicted effect) minus the average effect of all units. It is zero when everybody is included (q = 1).")
             if (isTRUE(o$plot)) {

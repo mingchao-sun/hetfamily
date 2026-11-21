@@ -84,3 +84,6 @@ het_collect <- function(data, o, K, vcov = "hc3", monotonize = TRUE, cost = 0, c
 }
 
 het_row <- function(v, names) as.list(stats::setNames(as.numeric(v[names]), names))
+
+# Drop the missing (NA or NaN) numeric entries of a row so that jamovi shows the empty cell (a dot) instead of the text "NaN".
+nonan <- function(v) v[!vapply(v, function(x) length(x) == 1L && is.numeric(x) && is.na(x), logical(1))]
