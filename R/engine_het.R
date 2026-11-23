@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Generic machine learning inference on heterogeneous treatment effects in a randomized experiment
 # (Chernozhukov, Demirer, Duflo and Fernandez-Val, 2018/2023): best linear predictor (BLP), sorted group average treatment
 # effects (GATES), classification analysis (CLAN), and the value of a treatment rule built on the same proxy.
@@ -22,11 +23,11 @@ het_learner <- function(type, lambda_rule = "lambda.min", nfolds_cv = 5, trees =
             return(as.numeric(stats::predict(cv, Xte, s = lambda_rule)))
         }
         if (type == "rf") {
-            if (!requireNamespace("ranger", quietly = TRUE)) stop("The random forest needs the ranger package.", call. = FALSE)
+            if (!requireNamespace("ranger", quietly = TRUE)) stop(xl("The random forest needs the ranger package."), call. = FALSE)
             fit <- ranger::ranger(x = Xtr, y = ytr, num.trees = trees)
             return(as.numeric(stats::predict(fit, Xte)$predictions))
         }
-        stop("Unknown learner.", call. = FALSE)
+        stop(xl("Unknown learner."), call. = FALSE)
     }
 }
 
@@ -36,7 +37,7 @@ het_wls <- function(y, X, w, vcov = c("hc3", "hc2", "hc1", "hc0", "const")) {
     vcov <- match.arg(vcov)
     sw <- sqrt(w); Xw <- X * sw; yw <- y * sw
     qrx <- qr(Xw); n <- length(y); k <- qrx$rank
-    if (k < ncol(X)) stop("The regressors of the second stage are collinear.", call. = FALSE)
+    if (k < ncol(X)) stop(xl("The regressors of the second stage are collinear."), call. = FALSE)
     XtXi <- chol2inv(qr.R(qrx)); b <- as.numeric(XtXi %*% crossprod(Xw, yw)); e <- as.numeric(yw - Xw %*% b)
     V <- if (vcov == "const") XtXi * sum(e^2) / (n - k) else {
         h <- rowSums((Xw %*% XtXi) * Xw)
@@ -55,7 +56,7 @@ het_groups <- function(S, K) {
         if (all(tabulate(g, K) >= 2)) return(g)
         S <- S + stats::rnorm(length(S), 0, 0.001)
     }
-    stop("The proxy for the treatment effect has too little variation for this number of groups: use fewer groups.", call. = FALSE)
+    stop(xl("The proxy for the treatment effect has too little variation for this number of groups: use fewer groups."), call. = FALSE)
 }
 
 # Rank-weighted average treatment effects (Yadlowsky et al., 2021) for the priority score S and the doubly robust scores Gam of a
@@ -160,9 +161,9 @@ het_generic <- function(y, d, X, Z = NULL, p = NULL, learners = "lasso", K = 5, 
     if (!is.null(moderators)) { PZ <- scale(moderators); PZ[is.na(PZ)] <- 0; attr(PZ, "scaled:center") <- NULL; attr(PZ, "scaled:scale") <- NULL; colnames(PZ) <- colnames(moderators) }
     if (is.null(p)) p <- mean(d)
     if (length(p) == 1) p <- rep(p, n)
-    if (any(p <= 0 | p >= 1)) stop("The propensity score must lie strictly between 0 and 1.", call. = FALSE)
-    if (K < 2 || K > 10) stop("The number of groups must be between 2 and 10.", call. = FALSE)
-    if (min(sum(d == 1), sum(d == 0)) * min(share_main, 1 - share_main) < 4 * K) stop("The sample is too small for this number of groups; use fewer groups.", call. = FALSE)
+    if (any(p <= 0 | p >= 1)) stop(xl("The propensity score must lie strictly between 0 and 1."), call. = FALSE)
+    if (K < 2 || K > 10) stop(xl("The number of groups must be between 2 and 10."), call. = FALSE)
+    if (min(sum(d == 1), sum(d == 0)) * min(share_main, 1 - share_main) < 4 * K) stop(xl("The sample is too small for this number of groups; use fewer groups."), call. = FALSE)
     lr <- stats::setNames(lapply(learners, het_learner, lambda_rule = lambda_rule, trees = trees), learners)
     res <- stats::setNames(lapply(learners, function(l) vector("list", nsplit)), learners)
     for (s in seq_len(nsplit)) {

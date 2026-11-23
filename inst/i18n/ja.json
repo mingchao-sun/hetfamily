@@ -1,0 +1,631 @@
+{
+    "code": "ja",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "ja",
+                "plural_forms": "nplurals=2; plural=(n!=1);"
+            },
+            "Average effect by group": [
+                "群ごとの平均効果"
+            ],
+            "Average effect by group of predicted effect (GATES)": [
+                "予測した効果の群ごとの平均効果（GATES）"
+            ],
+            "Best for BLP": [
+                "BLPで最良"
+            ],
+            "Best for GATES and CLAN": [
+                "GATESとCLANで最良"
+            ],
+            "Best linear predictor of the effects": [
+                "効果の最良線形予測子"
+            ],
+            "Best linear predictor, sorted group effects and classification analysis": [
+                "最良線形予測子、並べ替えた群ごとの効果、分類分析"
+            ],
+            "Bootstrap samples per split": [
+                "分割ごとのブートストラップの標本数"
+            ],
+            "CI lower": [
+                "信頼区間の下限"
+            ],
+            "CI upper": [
+                "信頼区間の上限"
+            ],
+            "Change of the effect per standard deviation of each moderator": [
+                "調整変数の標準偏差あたりの効果の変化"
+            ],
+            "Classical": [
+                "古典的"
+            ],
+            "Classification analysis": [
+                "分類分析"
+            ],
+            "Coefficient plot": [
+                "係数のプロット"
+            ],
+            "Confidence level (%)": [
+                "信頼水準（%）"
+            ],
+            "Control group value": [
+                "対照群の値"
+            ],
+            "Control group value (blank = the first)": [
+                "対照群の値（空欄 = 最初の値）"
+            ],
+            "Cost of treating a unit (outcome units)": [
+                "個体を処置するコスト（結果変数の単位）"
+            ],
+            "Covariate": [
+                "共変量"
+            ],
+            "Covariates": [
+                "共変量"
+            ],
+            "Cross-validation minimum": [
+                "交差検証での最小値"
+            ],
+            "Data and setup guide": [
+                "データと設定のガイド"
+            ],
+            "Difference": [
+                "差"
+            ],
+            "Does ranking by predicted effect put the largest gains first?": [
+                "予測した効果で順位をつけると、最大の利得が先に来るか"
+            ],
+            "Effect Profile": [
+                "効果のプロファイル"
+            ],
+            "Effect Profile (CATE regression)": [
+                "効果のプロファイル（CATE回帰）"
+            ],
+            "Effect of the treatment and how it changes with each moderator (per standard deviation)": [
+                "処置の効果と、調整変数ごとの変化（標準偏差あたり）"
+            ],
+            "Elastic net": [
+                "エラスティックネット"
+            ],
+            "Estimate": [
+                "推定値"
+            ],
+            "Estimation": [
+                "推定"
+            ],
+            "Gain from treating the top share first (TOC)": [
+                "上位の割合を先に処置したときの利得（TOC）"
+            ],
+            "Group": [
+                "群"
+            ],
+            "Group effects plot": [
+                "群ごとの効果のプロット"
+            ],
+            "Heterogeneity": [
+                "異質性"
+            ],
+            "Heterogeneous Effects": [
+                "異質な効果"
+            ],
+            "Heterogeneous Effects (BLP, GATES, CLAN)": [
+                "異質な効果（BLP、GATES、CLAN）"
+            ],
+            "Heterogeneous Treatment Effects Family": [
+                "異質な処置効果ファミリー"
+            ],
+            "How the effect changes with each covariate": [
+                "共変量ごとに効果がどう変わるか"
+            ],
+            "How well each learner predicts the effects": [
+                "各学習器が効果をどの程度うまく予測するか"
+            ],
+            "Known propensity score (optional)": [
+                "既知の傾向スコア（任意）"
+            ],
+            "Lambda (BLP)": [
+                "Lambda（BLP）"
+            ],
+            "Lambda-bar (GATES)": [
+                "Lambda-bar（GATES）"
+            ],
+            "Lasso": [
+                "ラッソ"
+            ],
+            "Lasso and ridge penalty": [
+                "ラッソとリッジのペナルティ"
+            ],
+            "Learner": [
+                "学習器"
+            ],
+            "Learners": [
+                "学習器"
+            ],
+            "Least affected": [
+                "影響が最も小さい"
+            ],
+            "Linear regression": [
+                "線形回帰"
+            ],
+            "Method notes": [
+                "手法の注記"
+            ],
+            "Moderators (default: all covariates)": [
+                "調整変数（既定：すべての共変量）"
+            ],
+            "Most affected": [
+                "影響が最も大きい"
+            ],
+            "Notes": [
+                "注記"
+            ],
+            "Number of groups (GATES, CLAN)": [
+                "群の数（GATES、CLAN）"
+            ],
+            "Number of sample splits": [
+                "標本分割の回数"
+            ],
+            "One standard error above the minimum": [
+                "最小値より1標準誤差大きい値"
+            ],
+            "Outcome": [
+                "結果変数"
+            ],
+            "Output": [
+                "出力"
+            ],
+            "Output tables": [
+                "出力する表"
+            ],
+            "Priority Curve": [
+                "優先度曲線"
+            ],
+            "Priority Curve (RATE)": [
+                "優先度曲線（RATE）"
+            ],
+            "Priority curve plot": [
+                "優先度曲線のプロット"
+            ],
+            "Random forest": [
+                "ランダムフォレスト"
+            ],
+            "Random seed": [
+                "乱数のシード"
+            ],
+            "Rank-weighted average treatment effects": [
+                "順位で重みづけした平均処置効果"
+            ],
+            "Ridge": [
+                "リッジ"
+            ],
+            "Robust (HC1)": [
+                "頑健（HC1）"
+            ],
+            "Robust (HC3)": [
+                "頑健（HC3）"
+            ],
+            "Share of the sample used for estimation": [
+                "推定に使う標本の割合"
+            ],
+            "Share treated": [
+                "処置を受ける割合"
+            ],
+            "Simulated, 2000 people randomized with probability 0.5 to control or treated: id, arm, age, female, income, baseline, edu, urban, hhsize, health, noise1, noise2 and the outcome y. The effect is 0.3 + 0.5 female - 0.4 baseline (average 0.55; 87% of people gain); the other covariates do not matter for the effect. Use for all analyses.": [
+                "シミュレーション：2000人を、確率0.5で対照または処置にランダム化しています：id、arm、age、female、income、baseline、edu、urban、hhsize、health、noise1、noise2と、結果変数y。効果は 0.3 + 0.5 female − 0.4 baseline（平均0.55；87%の人が利益を得る）で、ほかの共変量は効果に関係しません。すべての分析で使います。"
+            ],
+            "Simulated, 600 people randomized to control or treated: id, arm, x1, x2, x3 and the outcome y. The effect is 0.4 for everybody: no heterogeneity to find. Use to see what the tests show when there is none.": [
+                "シミュレーション：600人を対照または処置にランダム化しています：id、arm、x1、x2、x3と、結果変数y。効果は全員で0.4で、見つけるべき異質性はありません。異質性がないときに検定が何を示すかを見るために使います。"
+            ],
+            "Sort the group effects (monotonize)": [
+                "群ごとの効果を並べ替える（単調化）"
+            ],
+            "Standard errors": [
+                "標準誤差"
+            ],
+            "Std. error": [
+                "標準誤差"
+            ],
+            "Treatment (arms)": [
+                "処置（群）"
+            ],
+            "Treatment Rule": [
+                "処置ルール"
+            ],
+            "Treatment Rule Value": [
+                "処置ルールの価値"
+            ],
+            "Treatment group value": [
+                "処置群の値"
+            ],
+            "Treatment group value (blank = the second)": [
+                "処置群の値（空欄 = 2番目の値）"
+            ],
+            "Treatment groups": [
+                "処置群"
+            ],
+            "Treatment operating characteristic": [
+                "処置の動作特性（TOC）"
+            ],
+            "Used for the profile": [
+                "プロファイルに使用"
+            ],
+            "Used for the ranking": [
+                "順位づけに使用"
+            ],
+            "Used for the rule": [
+                "ルールに使用"
+            ],
+            "Value of the rule: treat a unit if its predicted effect exceeds the cost": [
+                "ルールの価値：予測した効果がコストを上回る個体を処置する"
+            ],
+            "Value of treating the units with the largest predicted effect": [
+                "予測した効果が最大の個体を処置したときの価値"
+            ],
+            "Who benefits from a treatment? Generic machine learning inference on heterogeneous effects in randomized experiments (best linear predictor, sorted group effects, classification analysis) and the value of a treatment rule that treats the units with the largest predicted effects.": [
+                "処置から利益を得るのは誰か。ランダム化実験における異質な効果についての汎用の機械学習による推測（最良線形予測子、並べ替えた群ごとの効果、分類分析）と、予測した効果が最大の個体を処置するルールの価値を求めます。"
+            ],
+            "Who is affected most: covariate means (CLAN)": [
+                "最も影響を受けるのは誰か：共変量の平均（CLAN）"
+            ],
+            "The treatment needs at least two groups.": [
+                "処置には、少なくとも2つの群が必要です。"
+            ],
+            "The treatment has more than 12 groups.": [
+                "処置の群が12を超えています。"
+            ],
+            "The control group value '%s' is not among the treatment values (%s).": [
+                "対照群の値「%s」が、処置の値（%s）の中にありません。"
+            ],
+            "The %s must be a numeric variable (set its type to Continuous in the Data tab).": [
+                "%sは数値の変数でなければなりません（データタブで種類を連続に設定してください）。"
+            ],
+            "The %s has infinite values.": [
+                "%sに無限大の値があります。"
+            ],
+            "The treatment group value must be one of the non-control values (%s).": [
+                "処置群の値は、対照群以外の値（%s）のどれかでなければなりません。"
+            ],
+            "Select at least one covariate.": [
+                "共変量を1つ以上選んでください。"
+            ],
+            "propensity score": [
+                "傾向スコア"
+            ],
+            "outcome": [
+                "結果変数"
+            ],
+            "covariate": [
+                "共変量"
+            ],
+            "Select at least one learner.": [
+                "学習器を1つ以上選んでください。"
+            ],
+            "A variable can sit in one box only.": [
+                "1つの変数は、1つの欄にしか入れられません。"
+            ],
+            "Each group needs at least 20 units.": [
+                "どの群にも、個体が少なくとも20必要です。"
+            ],
+            "The moderators must be among the covariates (not in the covariates: %s).": [
+                "調整変数は、共変量の中から選ばなければなりません（共変量にないもの：%s）。"
+            ],
+            "No moderator column was found.": [
+                "調整変数の列が見つかりませんでした。"
+            ],
+            "The random forest needs the ranger package.": [
+                "ランダムフォレストには、rangerパッケージが必要です。"
+            ],
+            "Unknown learner.": [
+                "未知の学習器です。"
+            ],
+            "The regressors of the second stage are collinear.": [
+                "第2段階の説明変数が共線になっています。"
+            ],
+            "The proxy for the treatment effect has too little variation for this number of groups: use fewer groups.": [
+                "処置効果の代理変数の変動が、この群の数に対して小さすぎます。群の数を減らしてください。"
+            ],
+            "The propensity score must lie strictly between 0 and 1.": [
+                "傾向スコアは、0より大きく1より小さくなければなりません。"
+            ],
+            "The number of groups must be between 2 and 10.": [
+                "群の数は、2以上10以下でなければなりません。"
+            ],
+            "The sample is too small for this number of groups; use fewer groups.": [
+                "この群の数に対して、標本が小さすぎます。群の数を減らしてください。"
+            ],
+            "<p>Select the outcome, the treatment variable and the covariates that may change the effect to begin.</p>": [
+                "<p>結果変数、処置の変数、効果を変えうる共変量を選ぶと始まります。</p>"
+            ],
+            "Lambda = (slope)^2 x variance of the predicted effects: how much of the heterogeneity the learner captures in the best linear predictor; lambda-bar = the same for the group effects. The learner with the largest value is used below (medians over the sample splits).": [
+                "Lambda = （傾き）^2 × 予測した効果の分散：最良線形予測子で、学習器が異質性のどれだけを捉えているかを表します。lambda-barは、群ごとの効果について同じものです。最も値が大きい学習器を、以下で使います（標本分割にわたる中央値）。"
+            ],
+            "Average effect of the treatment": [
+                "処置の平均効果"
+            ],
+            "Heterogeneity (slope on the predicted effect)": [
+                "異質性（予測した効果への傾き）"
+            ],
+            "Learner: %s. The slope is 1 if the predicted effects are right on average and 0 if they carry no information about who gains; the p-value tests no heterogeneity that the learner can predict. A large p-value does not prove that the effect is constant.": [
+                "学習器：%s。傾きは、予測した効果が平均的に正しければ1、誰が利益を得るかについて何の情報もなければ0です。p値は、学習器が予測できる異質性がないことを検定します。p値が大きくても、効果が一定であることの証明にはなりません。"
+            ],
+            "Group %d%s": [
+                "群%d%s"
+            ],
+            " (least affected)": [
+                "（影響が最も小さい）"
+            ],
+            " (most affected)": [
+                "（影響が最も大きい）"
+            ],
+            "Group %d minus group 1": [
+                "群%d − 群1"
+            ],
+            "Learner: %s. Units are sorted into %d groups by the predicted effect.%s": [
+                "学習器：%s。個体は、予測した効果で%d個の群に分けています。%s"
+            ],
+            " The estimates are sorted so that they increase from group 1 to group K.": [
+                " 推定値は、群1から群Kへ増えるように並べ替えています。"
+            ],
+            "Means of the covariates in the least affected (group 1) and most affected (group %d) group, learner %s. Nominal variables appear as 0/1 indicators. Many covariates are compared, so single p-values need care.%s": [
+                "影響が最も小さい群（群1）と最も大きい群（群%d）での共変量の平均、学習器%s。名義の変数は0/1の指標として現れます。多数の共変量を比べるので、個々のp値には注意が必要です。%s"
+            ],
+            " The heterogeneity test does not reject, so the groups may reflect noise in the predictions: read this table with caution.": [
+                " 異質性の検定は棄却しないので、群は予測の中のノイズを反映しているかもしれません。この表は慎重に読んでください。"
+            ],
+            "%d units (%d treated with '%s', %d control with '%s'); %d random splits, each estimating on %d%% of the sample and learning on the rest; estimates are medians over the splits, and p-values and intervals follow the adjustments of Chernozhukov et al. (2018).": [
+                "個体%1$d個（「%3$s」の処置群%2$d個、「%5$s」の対照群%4$d個）；ランダムな分割%6$d回、各回で標本の%7$d%%を推定に、残りを学習に使います。推定値は分割にわたる中央値で、p値と区間は、Chernozhukov et al. (2018)の調整に従います。"
+            ],
+            "%d observation(s) with missing values were dropped.": [
+                "欠測のある%d個の観測を除きました。"
+            ],
+            "The probability of treatment is taken to be the share treated, %s.": [
+                "処置の確率は、処置を受けた割合%sとしています。"
+            ],
+            "Group of predicted effect (1 = lowest)": [
+                "予測した効果の群（1 = 最小）"
+            ],
+            "Average treatment effect": [
+                "平均処置効果"
+            ],
+            "Orange: average effect with its interval; dashed: no effect": [
+                "橙：平均効果とその区間；破線：効果なし"
+            ],
+            "Gain from the rule compared with treating nobody": [
+                "誰も処置しない場合と比べた、ルールの利得"
+            ],
+            "Gain from the rule compared with treating everybody": [
+                "全員を処置する場合と比べた、ルールの利得"
+            ],
+            "Average effect of the treatment (for reference)": [
+                "処置の平均効果（参考）"
+            ],
+            "Share of units the rule treats": [
+                "ルールが処置する個体の割合"
+            ],
+            "Learner: %s. Value in outcome units per unit of the population, net of the cost of %s per treated unit. The rule is learned on one part of the sample and evaluated with doubly robust scores on the other part; medians over %d splits.": [
+                "学習器：%s。母集団の1単位あたりの、結果変数の単位での価値で、処置1件あたりのコスト%sを差し引いたものです。ルールは標本の一部で学習し、残りの部分で二重頑健なスコアにより評価します。%d回の分割にわたる中央値です。"
+            ],
+            "%d units (%d treated with '%s', %d control with '%s').": [
+                "個体%1$d個（「%3$s」の処置群%2$d個、「%5$s」の対照群%4$d個）。"
+            ],
+            "Treating everybody would be worse than treating only the units with a large predicted effect.": [
+                "全員を処置するよりも、予測した効果が大きい個体だけを処置するほうが良い結果になります。"
+            ],
+            "<p>Select the outcome, the treatment variable and the covariates that may change the effect to begin. Moderators default to all covariates.</p>": [
+                "<p>結果変数、処置の変数、効果を変えうる共変量を選ぶと始まります。調整変数の既定は、すべての共変量です。</p>"
+            ],
+            "Effect at the average of the moderators": [
+                "調整変数が平均のときの効果"
+            ],
+            "Change per standard deviation of %s": [
+                "%sの標準偏差あたりの変化"
+            ],
+            "Learner: %s. The moderators are standardised (mean 0, standard deviation 1), so the first row is the average effect and each other row is how much the effect changes when that moderator rises by one standard deviation, the others held fixed in this linear approximation. It is a description of how the effect varies, not a causal effect of the moderator.": [
+                "学習器：%s。調整変数は標準化されている（平均0、標準偏差1）ので、最初の行は平均効果で、ほかの行は、その調整変数が標準偏差1つ分上がったとき、ほかを固定したときに効果がどれだけ変わるかを、この線形近似で表します。効果がどう変わるかの記述であって、調整変数の因果効果ではありません。"
+            ],
+            "%d units (%d treated with '%s', %d control with '%s'); %d random splits, each estimating on %d%% of the sample and learning on the rest; the regression of the doubly robust scores on the moderators is done on the estimation part and combined by medians, with the adjustments of Chernozhukov et al. (2018).": [
+                "個体%1$d個（「%3$s」の処置群%2$d個、「%5$s」の対照群%4$d個）；ランダムな分割%6$d回、各回で標本の%7$d%%を推定に、残りを学習に使います。二重頑健なスコアの調整変数への回帰は、推定用の部分で行い、中央値で統合します。調整は、Chernozhukov et al. (2018)に従います。"
+            ],
+            "Many moderators are compared, so single p-values need care.": [
+                "多数の調整変数を比べるので、個々のp値には注意が必要です。"
+            ],
+            "Change of the effect per standard deviation of the moderator": [
+                "調整変数の標準偏差あたりの効果の変化"
+            ],
+            "AUTOC (area under the TOC curve)": [
+                "AUTOC（TOC曲線の下の面積）"
+            ],
+            "Qini (weights the top ranks more)": [
+                "Qini（上位の順位をより重くする）"
+            ],
+            "Learner: %s. A positive value with a small p-value means that units ranked high by the predicted effect gain more than the average unit, so the ranking is useful for deciding whom to treat first; zero means the ranking is no better than a random order. The units are those of the estimation part of each split; medians over %d splits.": [
+                "学習器：%s。正の値でp値が小さいときは、予測した効果で上位に順位づけられた個体が、平均的な個体より多くの利得を得ることを意味し、順位づけは、誰を先に処置するかの判断に役立ちます。0なら、順位づけはランダムな順序より良くありません。個体は、各分割の推定用の部分のものです；%d回の分割にわたる中央値です。"
+            ],
+            "TOC(q): the average effect of the top share q of the units (ranked by predicted effect) minus the average effect of all units. It is zero when everybody is included (q = 1).": [
+                "TOC(q)：予測した効果で順位づけた上位の割合qの個体の平均効果から、全個体の平均効果を引いた値です。全員を含めると（q = 1）0になります。"
+            ],
+            "%d units (%d treated with '%s', %d control with '%s'); %d random splits, %d bootstrap samples each for the standard errors; estimates are medians over the splits, and p-values and intervals follow the adjustments of Chernozhukov et al. (2018).": [
+                "個体%1$d個（「%3$s」の処置群%2$d個、「%5$s」の対照群%4$d個）；ランダムな分割%6$d回、標準誤差には各回でブートストラップの標本%7$d個；推定値は分割にわたる中央値で、p値と区間は、Chernozhukov et al. (2018)の調整に従います。"
+            ],
+            "Share of units treated first (highest predicted effect)": [
+                "先に処置する個体の割合（予測した効果が最大のもの）"
+            ],
+            "TOC: gain over the average effect": [
+                "TOC：平均効果に対する利得"
+            ],
+            "AUTOC %s; dashed: ranking no better than random": [
+                "AUTOC %s；破線：ランダムな順位づけと同程度"
+            ],
+            "yes": [
+                "はい"
+            ],
+            "<h3>Heterogeneous Effects: data and setup</h3>": [
+                "<h3>異質な効果：データと設定</h3>"
+            ],
+            "<p>Asks whether the effect of a randomized treatment differs between people and who gains most. It needs one row per unit, a treatment variable with a control and a treated group, an outcome, and the baseline covariates that may change the effect (measured before the treatment).</p>": [
+                "<p>ランダム化された処置の効果が人によって違うか、誰が最も利益を得るかを調べます。個体ごとに1行、対照群と処置群を持つ処置の変数、結果変数、効果を変えうるベースラインの共変量（処置の前に測定したもの）が必要です。</p>"
+            ],
+            "<h4>Sample data: heterogeneity found</h4>": [
+                "<h4>サンプルデータ：異質性が見つかる</h4>"
+            ],
+            "<b>Simulated heterogeneous trial</b>": [
+                "<b>Simulated heterogeneous trial</b>"
+            ],
+            "arm (control group: control, treatment group: treated; leave both blank)": [
+                "arm（対照群：control、処置群：treated；どちらも空欄のまま）"
+            ],
+            "age, female, income, baseline, edu, urban, hhsize, health, noise1, noise2": [
+                "age, female, income, baseline, edu, urban, hhsize, health, noise1, noise2"
+            ],
+            "<p>2000 people randomized with probability 0.5. The true effect is 0.3 + 0.5 female - 0.4 baseline: average 0.55, larger for women and for people with a low baseline. Expected: average effect 0.533 (s.e. 0.064, interval 0.392 to 0.677); slope on the predicted effect 0.972 (s.e. 0.140, interval 0.667 to 1.278, p &lt; .001); group effects rising from -0.120 (group 1) to 1.153 (group 5), the difference 1.271 (s.e. 0.200, interval 0.823 to 1.718); in the classification table female is 0.20 in the least and 0.85 in the most affected group (difference 0.655, p &lt; .001) and baseline 1.212 against -1.160 (difference -2.366, p &lt; .001), while the noise variables do not differ. With the random forest ticked as well, lasso is still the learner with the larger lambda (0.200 against 0.129).</p>": [
+                "<p>2000人を確率0.5でランダム化。真の効果は 0.3 + 0.5 female − 0.4 baseline で、平均0.55、女性とbaselineが低い人で大きくなります。期待される結果：平均効果0.533（標準誤差0.064、区間0.392〜0.677）；予測した効果への傾き0.972（標準誤差0.140、区間0.667〜1.278、p &lt; .001）；群ごとの効果は-0.120（群1）から1.153（群5）へ上がり、その差は1.271（標準誤差0.200、区間0.823〜1.718）；分類の表では、femaleは影響が最も小さい群で0.20、最も大きい群で0.85（差0.655、p &lt; .001）、baselineは1.212と-1.160（差-2.366、p &lt; .001）で、ノイズの変数に差はありません。ランダムフォレストにもチェックを入れても、lambdaが大きい学習器はラッソのままです（0.200対0.129）。</p>"
+            ],
+            "<h4>Sample data: no heterogeneity</h4>": [
+                "<h4>サンプルデータ：異質性がない</h4>"
+            ],
+            "<b>Simulated homogeneous trial</b>": [
+                "<b>Simulated homogeneous trial</b>"
+            ],
+            "arm": [
+                "arm"
+            ],
+            "<p>The effect is 0.4 for everybody. Expected: average effect 0.479 (interval 0.219 to 0.736), slope on the predicted effect -0.336 (interval -2.162 to 1.610, p 0.979) and top minus bottom group difference 0.316 (p 0.523): no heterogeneity is found. In the classification table x1 appears to differ between the groups, but the groups are formed from noise in the predictions: read that table only when heterogeneity has been found.</p>": [
+                "<p>効果は全員で0.4です。期待される結果：平均効果0.479（区間0.219〜0.736）、予測した効果への傾き-0.336（区間-2.162〜1.610、p 0.979）、最上位群と最下位群の差0.316（p 0.523）で、異質性は見つかりません。分類の表ではx1が群の間で違って見えますが、群は予測の中のノイズから作られています。この表は、異質性が見つかったときだけ読んでください。</p>"
+            ],
+            "<h4>Reading the tables</h4><p>The <b>slope</b> in the first table tests whether the learner finds real heterogeneity; the group effects show how much the effect rises from the lowest to the highest predicted group; the last table shows who the most affected are. Heavy computations run many random sample splits: reduce the number of splits to try things out.</p>": [
+                "<h4>表の読み方</h4><p>最初の表の<b>傾き</b>は、学習器が本当の異質性を見つけているかを検定します。群ごとの効果は、予測した効果が最小の群から最大の群へ、効果がどれだけ上がるかを示し、最後の表は、最も影響を受けるのが誰かを示します。計算の重い処理は、ランダムな標本分割を何度も行います。試すときは、分割の回数を減らしてください。</p>"
+            ],
+            "<h3>Priority Curve: data and setup</h3>": [
+                "<h3>優先度曲線：データと設定</h3>"
+            ],
+            "<p>Asks whether treating first the units with the largest predicted effect really puts the largest gains first. The data are the same as for <i>Heterogeneous Effects</i>.</p>": [
+                "<p>予測した効果が最大の個体を先に処置すると、本当に最大の利得が先に来るかを調べます。データは<i>異質な効果</i>と同じです。</p>"
+            ],
+            "<h4>Sample data: a useful ranking</h4>": [
+                "<h4>サンプルデータ：役に立つ順位づけ</h4>"
+            ],
+            "<p>Expected: AUTOC 0.400 (s.e. 0.065, interval 0.252 to 0.547, p &lt; .001) and Qini 0.124 (s.e. 0.018, interval 0.084 to 0.165). The 10% of the units with the largest predicted effect gain 0.829 more than the average unit (interval 0.392 to 1.270), the top half 0.340 more, and the curve falls to zero when everybody is treated.</p>": [
+                "<p>期待される結果：AUTOC 0.400（標準誤差0.065、区間0.252〜0.547、p &lt; .001）、Qini 0.124（標準誤差0.018、区間0.084〜0.165）。予測した効果が最大の上位10%の個体は、平均的な個体より0.829多く（区間0.392〜1.270）、上位半分は0.340多く利得を得て、全員を処置すると曲線は0に下がります。</p>"
+            ],
+            "<p>Expected: AUTOC -0.052 (interval -0.323 to 0.202, p 1.000) and Qini -0.020 (p 0.890): the ranking is no better than a random order.</p>": [
+                "<p>期待される結果：AUTOC -0.052（区間-0.323〜0.202、p 1.000）、Qini -0.020（p 0.890）：順位づけは、ランダムな順序より良くありません。</p>"
+            ],
+            "<h3>Effect Profile: data and setup</h3>": [
+                "<h3>効果のプロファイル：データと設定</h3>"
+            ],
+            "<p>Describes how the treatment effect changes with each covariate: the doubly robust score of every unit (an unbiased, noisy measure of its own effect) is regressed on the covariates, which gives the best linear approximation of the conditional effect. It answers questions such as <i>by how much does the effect rise when baseline falls by one standard deviation</i>. The data are the same as for <i>Heterogeneous Effects</i>.</p>": [
+                "<p>処置効果が、共変量ごとにどう変わるかを記述します。各個体の二重頑健なスコア（その個体自身の効果の、偏りのない、ノイズの多い測定値）を共変量に回帰し、条件付き効果の最良線形近似を求めます。たとえば、<i>baselineが標準偏差1つ分下がると、効果はどれだけ上がるか</i>といった問いに答えます。データは<i>異質な効果</i>と同じです。</p>"
+            ],
+            "<h4>Sample data</h4>": [
+                "<h4>サンプルデータ</h4>"
+            ],
+            "leave empty (all covariates)": [
+                "空欄のまま（すべての共変量）"
+            ],
+            "<p>The true effect is 0.3 + 0.5 female - 0.4 baseline; per standard deviation of the covariate that is +0.25 for female and -0.40 for baseline. Expected: effect at the average of the moderators 0.538 (s.e. 0.063, interval 0.395 to 0.678); female +0.234 (s.e. 0.063, p &lt; .001), baseline -0.410 (s.e. 0.064, p &lt; .001); the other eight moderators between -0.045 and +0.047, none significant. With only <i>female</i> and <i>baseline</i> as moderators (and covariates age, female, baseline, noise1): 0.544, +0.239 and -0.436.</p>": [
+                "<p>真の効果は 0.3 + 0.5 female − 0.4 baseline で、共変量の標準偏差あたりでは、femaleが+0.25、baselineが-0.40です。期待される結果：調整変数が平均のときの効果0.538（標準誤差0.063、区間0.395〜0.678）；female +0.234（標準誤差0.063、p &lt; .001）、baseline -0.410（標準誤差0.064、p &lt; .001）；ほかの8つの調整変数は-0.045〜+0.047で、有意なものはありません。調整変数を<i>female</i>と<i>baseline</i>だけにすると（共変量はage、female、baseline、noise1）、0.544、+0.239、-0.436です。</p>"
+            ],
+            "<h4>Data layout</h4><p>One row per unit. Moderators must be among the covariates (they are what the learners and the regression use); leave the box empty to use all covariates. Nominal moderators enter as 0/1 indicators and are standardised like the others.</p>": [
+                "<h4>データの形</h4><p>個体ごとに1行です。調整変数は、共変量の中から選びます（学習器と回帰が使うのは共変量です）。すべての共変量を使うときは、欄を空欄にします。名義の調整変数は、0/1の指標として入り、ほかと同じように標準化されます。</p>"
+            ],
+            "<h3>Treatment Rule Value: data and setup</h3>": [
+                "<h3>処置ルールの価値：データと設定</h3>"
+            ],
+            "<p>Estimates how much better off the population would be if only the units whose predicted effect exceeds a cost were treated. The data are the same as for <i>Heterogeneous Effects</i>.</p>": [
+                "<p>予測した効果がコストを上回る個体だけを処置したとき、母集団がどれだけ良くなるかを推定します。データは<i>異質な効果</i>と同じです。</p>"
+            ],
+            "<p>Expected: the rule treats 87.6% of the units; the gain over treating nobody is 0.554 (s.e. 0.060, interval 0.418 to 0.691), the gain over treating everybody is 0.019 (interval -0.030 to 0.067, p 0.758): nearly everybody gains, so selecting hardly helps. The average effect is 0.531. Set the cost to 0.5: the rule then treats 54.5% of the units and the gain over treating everybody becomes 0.153 (interval 0.055 to 0.253).</p>": [
+                "<p>期待される結果：ルールは個体の87.6%を処置します。誰も処置しない場合に対する利得は0.554（標準誤差0.060、区間0.418〜0.691）、全員を処置する場合に対する利得は0.019（区間-0.030〜0.067、p 0.758）で、ほぼ全員が利益を得るので、選別はほとんど役に立ちません。平均効果は0.531です。コストを0.5にすると、ルールは個体の54.5%を処置し、全員を処置する場合に対する利得は0.153（区間0.055〜0.253）になります。</p>"
+            ],
+            "<h3>Heterogeneous Effects: method notes</h3>": [
+                "<h3>異質な効果：手法の注記</h3>"
+            ],
+            "<h4>The idea</h4><p>Machine learning can predict who gains most, but its predictions are noisy and, used naively on the same data, give misleading inference. The generic approach of Chernozhukov, Demirer, Duflo and Fernandez-Val (2018) avoids this: split the sample at random into two halves; train the learner on one half, which gives a prediction of the outcome without treatment (B) and of the effect (S), then estimate on the other half. Because the treatment is randomized, the estimates are valid whatever the quality of the learner.</p>": [
+                "<h4>考え方</h4><p>機械学習は、誰が最も利益を得るかを予測できますが、その予測にはノイズがあり、同じデータでそのまま使うと、誤解を招く推測になります。Chernozhukov, Demirer, Duflo and Fernandez-Val (2018)の汎用の方法は、これを避けます。標本をランダムに2つの半分に分け、一方で学習器を学習させて、処置なしの結果変数の予測（B）と効果の予測（S）を得て、もう一方の半分で推定します。処置はランダム化されているので、学習器の質にかかわらず、推定値は有効です。</p>"
+            ],
+            "<h4>What is estimated</h4><ul><li><b>Best linear predictor (BLP)</b>: a regression of the outcome on B and on the treatment and the treatment times the demeaned prediction S, weighted by 1/(p(1-p)). The first coefficient is the average effect; the second is the slope on the prediction. A slope of 1 means the predictions are right on average, 0 that they carry no information; a significant positive slope shows heterogeneity.</li>": [
+                "<h4>推定するもの</h4><ul><li><b>最良線形予測子（BLP）</b>：結果変数を、B、処置、処置と平均を引いた予測Sの積に回帰し、1/(p(1-p))で重みづけします。最初の係数が平均効果で、2番目が予測への傾きです。傾きが1なら、予測は平均的に正しく、0なら、予測に情報はありません。有意に正の傾きは、異質性を示します。</li>"
+            ],
+            "<li><b>Sorted group average treatment effects (GATES)</b>: the average effect in groups formed by quantiles of S. A large and significant difference between the top and bottom groups shows who gains.</li>": [
+                "<li><b>並べ替えた群ごとの平均処置効果（GATES）</b>：Sの分位点で作った群ごとの平均効果です。上位の群と下位の群の差が大きく有意なら、誰が利益を得るかが分かります。</li>"
+            ],
+            "<li><b>Classification analysis (CLAN)</b>: the average covariates of the least and most affected groups, to describe who they are.</li></ul>": [
+                "<li><b>分類分析（CLAN）</b>：影響が最も小さい群と最も大きい群の共変量の平均で、それが誰なのかを記述します。</li></ul>"
+            ],
+            "<h4>Splits and learners</h4><p>One split gives a result that depends on the luck of the split. The analysis is repeated for many random splits and combined: estimates by the median over splits, the p-value by twice the median p-value, and the confidence interval by the medians of the bounds of intervals with level 1 - alpha/2. This costs a little power but makes the inference valid for the whole procedure. With several learners, the one with the largest lambda (BLP) or lambda-bar (GATES, CLAN) is shown.</p>": [
+                "<h4>分割と学習器</h4><p>1回の分割では、結果が分割の運に左右されます。そこで、ランダムな分割を何度も繰り返して統合します。推定値は分割にわたる中央値、p値は中央値のp値の2倍、信頼区間は、水準1 − alpha/2の区間の境界の中央値です。検出力は少し下がりますが、手続き全体として有効な推測になります。学習器が複数あるときは、lambda（BLP）またはlambda-bar（GATES、CLAN）が最大のものを示します。</p>"
+            ],
+            "<h4>Limits</h4><p>Randomized experiments (or a known propensity score), a binary comparison and a continuous outcome. Covariates are used as given: add the transformations and interactions you think matter. Absence of significant heterogeneity does not mean a constant effect; it means the learner could not find a predictable difference at this sample size. The group effects are conditional on the predictions, which depend on the split. Second-stage results equal the R package GenericML on the same predictions; the learners and random numbers differ between packages, so complete results are close but not identical.</p>": [
+                "<h4>限界</h4><p>ランダム化実験（または既知の傾向スコア）、2値の比較、連続の結果変数が対象です。共変量は与えられたまま使うので、重要だと思う変換や交互作用は、自分で加えてください。有意な異質性がなくても、効果が一定だとは限りません。この標本の大きさでは、学習器が予測可能な違いを見つけられなかった、ということです。群ごとの効果は、分割に依存する予測を条件としています。第2段階の結果は、同じ予測を使ったRパッケージGenericMLに一致します。学習器と乱数はパッケージによって違うので、全体の結果は近いものの、同一ではありません。</p>"
+            ],
+            "<h3>Priority Curve: method notes</h3>": [
+                "<h3>優先度曲線：手法の注記</h3>"
+            ],
+            "<h4>What it does</h4><p>Rank the units by the predicted effect, from the largest down. The <b>TOC curve</b> (treatment operating characteristic) shows, for each share q of the units treated first, how much more the top q gain on average than the average unit. If the ranking is informative the curve starts high and falls to zero at q = 1; if it is no better than random it stays near zero. The <b>AUTOC</b> is the area under the curve (the average of the TOC over all ranks) and the <b>Qini</b> weights the curve by q; both are zero for a random ranking and positive for a useful one (Yadlowsky et al., 2021).</p>": [
+                "<h4>この分析がすること</h4><p>個体を、予測した効果の大きいほうから順位づけします。<b>TOC曲線</b>（処置の動作特性）は、先に処置する個体の割合qごとに、上位qの個体が平均的な個体より平均してどれだけ多く利得を得るかを示します。順位づけに情報があれば、曲線は高く始まり、q = 1で0に下がります。ランダムと変わらなければ、0の近くにとどまります。<b>AUTOC</b>は曲線の下の面積（すべての順位にわたるTOCの平均）で、<b>Qini</b>は曲線をqで重みづけしたものです。どちらも、ランダムな順位づけでは0、役に立つ順位づけでは正になります（Yadlowsky et al., 2021）。</p>"
+            ],
+            "<h4>Estimation</h4><p>As in the other analyses of this module the learner is trained on one part of the sample and the curve is evaluated on the other part, with doubly robust scores (the difference of the predicted outcomes plus a correction using the realized outcome and the known assignment probability), so the estimates are valid whatever the quality of the learner. The point estimates equal grf::rank_average_treatment_effect. Standard errors come from a bootstrap of the evaluation units; results of many random splits are combined by medians with the adjustments of Chernozhukov et al. (2018).</p>": [
+                "<h4>推定</h4><p>このモジュールのほかの分析と同じく、学習器は標本の一部で学習し、曲線はもう一方の部分で、二重頑健なスコア（予測した結果変数の差に、実現した結果変数と既知の割り当て確率による補正を加えたもの）を使って評価します。そのため、学習器の質にかかわらず、推定値は有効です。点推定値は、grf::rank_average_treatment_effectに一致します。標準誤差は、評価用の個体のブートストラップから求め、多数のランダムな分割の結果は、Chernozhukov et al. (2018)の調整とともに中央値で統合します。</p>"
+            ],
+            "<h4>Limits</h4><p>AUTOC is a global measure: it can be positive with a ranking that is useful only for the top few percent, and the Qini gives more weight to those. The curve says nothing about costs; use <i>Treatment Rule Value</i> for a rule with a cost. Randomized experiments (or a known propensity score), a binary comparison and a continuous outcome.</p>": [
+                "<h4>限界</h4><p>AUTOCは全体的な指標です。上位数%でしか役に立たない順位づけでも正になることがあり、Qiniはそれらにより大きな重みを与えます。曲線はコストについては何も言いません。コストのあるルールには、<i>処置ルールの価値</i>を使ってください。ランダム化実験（または既知の傾向スコア）、2値の比較、連続の結果変数が対象です。</p>"
+            ],
+            "<h3>Effect Profile: method notes</h3>": [
+                "<h3>効果のプロファイル：手法の注記</h3>"
+            ],
+            "<h4>What it does</h4><p>As in the other analyses of this module the learners are trained on one part of the sample and the estimation is done on the other. For each unit of the estimation part the <b>doubly robust score</b> (the difference of the predicted outcomes plus a correction using the realized outcome and the assignment probability) has the conditional effect as its expectation given the covariates, so regressing the scores on the moderators gives the best linear approximation of the conditional effect (Semenova and Chernozhukov, 2021), valid whatever the quality of the learners. The standard errors are robust (HC3).</p>": [
+                "<h4>この分析がすること</h4><p>このモジュールのほかの分析と同じく、学習器は標本の一部で学習し、推定はもう一方の部分で行います。推定用の部分の各個体の<b>二重頑健なスコア</b>（予測した結果変数の差に、実現した結果変数と割り当て確率による補正を加えたもの）は、共変量を与えたときの期待値が条件付き効果なので、スコアを調整変数に回帰すると、条件付き効果の最良線形近似が得られます（Semenova and Chernozhukov, 2021）。これは、学習器の質にかかわらず有効です。標準誤差は頑健なもの（HC3）です。</p>"
+            ],
+            "<h4>Reading the table</h4><ul><li>The moderators are standardised with the sample mean and standard deviation: the first row is the effect for a unit at the average of all moderators and every other row is the change of the effect per standard deviation of that moderator, holding the others fixed in the linear approximation.</li>": [
+                "<h4>表の読み方</h4><ul><li>調整変数は、標本の平均と標準偏差で標準化されます。最初の行は、すべての調整変数が平均のときの個体の効果で、ほかの行は、線形近似でほかを固定したときの、その調整変数の標準偏差あたりの効果の変化です。</li>"
+            ],
+            "<li>A significant row says the effect varies with that variable; it does not say the variable causes the variation (it may stand for another one). Compare with <i>Heterogeneous Effects</i>: CLAN describes who is most affected without regression, this table gives marginal changes.</li>": [
+                "<li>有意な行は、その変数によって効果が変わることを示しますが、その変数が変化の原因であることは示しません（別の変数の代わりかもしれません）。<i>異質な効果</i>と比べてください。CLANは回帰を使わずに、最も影響を受けるのが誰かを記述し、この表は限界的な変化を示します。</li>"
+            ],
+            "<li>With many moderators some will look significant by chance; results of many random splits are combined with the conservative adjustments of the module (p-values twice the median).</li></ul>": [
+                "<li>調整変数が多いと、偶然に有意に見えるものが出てきます。多数のランダムな分割の結果は、このモジュールの保守的な調整（p値は中央値の2倍）で統合します。</li></ul>"
+            ],
+            "<h4>Limits</h4><p>A linear approximation: it cannot show non-linear or interaction patterns (add squares or products as variables to explore them). Randomized experiments (or a known propensity score), a binary comparison and a continuous outcome. The regression of scores on the moderators equals grf::best_linear_projection on the same scores.</p>": [
+                "<h4>限界</h4><p>線形近似なので、非線形や交互作用のパターンは示せません（調べるには、2乗や積を変数として加えてください）。ランダム化実験（または既知の傾向スコア）、2値の比較、連続の結果変数が対象です。スコアの調整変数への回帰は、同じスコアに対するgrf::best_linear_projectionに一致します。</p>"
+            ],
+            "<h3>Treatment Rule Value: method notes</h3>": [
+                "<h3>処置ルールの価値：手法の注記</h3>"
+            ],
+            "<h4>What it does</h4><p>A treatment rule treats a unit when its predicted effect exceeds the cost of treating it. The value of the rule is its average effect on the outcome net of cost. The analysis learns the predicted effects on one half of the sample and evaluates the rule on the other half with doubly robust scores (the difference of the predicted outcomes plus a correction using the realized outcome and the known assignment probability), so the estimate is valid whatever the quality of the learner. It is repeated over random splits and combined by medians as in <i>Heterogeneous Effects</i>.</p>": [
+                "<h4>この分析がすること</h4><p>処置ルールは、予測した効果が処置のコストを上回るとき、その個体を処置します。ルールの価値は、コストを差し引いた、結果変数への平均効果です。この分析は、標本の半分で予測した効果を学習し、もう一方の半分で、二重頑健なスコア（予測した結果変数の差に、実現した結果変数と既知の割り当て確率による補正を加えたもの）を使ってルールを評価します。そのため、学習器の質にかかわらず、推定値は有効です。<i>異質な効果</i>と同じく、ランダムな分割を繰り返し、中央値で統合します。</p>"
+            ],
+            "<h4>Reading the table</h4><p>The gain over treating nobody says whether the rule helps at all; the gain over treating everybody says whether being selective pays. If the treatment helps almost everybody, the second gain is near zero. The cost is in outcome units: with a positive cost, only units whose predicted effect exceeds it are treated.</p>": [
+                "<h4>表の読み方</h4><p>誰も処置しない場合に対する利得は、ルールが少しでも役に立つかを示し、全員を処置する場合に対する利得は、選別に意味があるかを示します。処置がほぼ全員の役に立つなら、後者の利得は0に近くなります。コストは結果変数の単位です。コストが正のときは、予測した効果がそれを上回る個体だけを処置します。</p>"
+            ],
+            "<h4>Limits</h4><p>The rule is not the optimal rule but one based on the learner's predictions of the effect; the value is estimated for the rule learned in each split. Treatment capacity limits and fairness constraints are not modelled. See also Kitagawa and Tetenov (2018) on empirical welfare maximization.</p>": [
+                "<h4>限界</h4><p>このルールは最適なルールではなく、学習器による効果の予測に基づくルールです。価値は、各分割で学習したルールについて推定します。処置の容量制限や公平性の制約は、モデルに入っていません。経験的な厚生最大化については、Kitagawa and Tetenov (2018)も参照してください。</p>"
+            ],
+            "Field": [
+                "項目"
+            ],
+            "Set to": [
+                "設定値"
+            ],
+            "Dataset": [
+                "データセット"
+            ],
+            "Number of groups": [
+                "群の数"
+            ],
+            "Moderators": [
+                "調整変数"
+            ],
+            "Cost of treating a unit": [
+                "個体を処置するコスト"
+            ],
+            "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Heterogeneous Treatment Effects Family; the library lists each data set by the bold name below.</i></p>": [
+                "<p><i>サンプルデータは、ファイル ＞ 開く ＞ データライブラリ ＞ Heterogeneous Treatment Effects Family から開きます。ライブラリでは、各データセットが下の太字の名前で並んでいます。</i></p>"
+            ],
+            "Elastic net (alpha 0.5)": [
+                "エラスティックネット（alpha 0.5）"
+            ]
+        }
+    }
+}

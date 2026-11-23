@@ -1,0 +1,631 @@
+{
+    "code": "zh_Hans",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "zh_Hans",
+                "plural_forms": "nplurals=2; plural=(n!=1);"
+            },
+            "Average effect by group": [
+                "各组的平均效应"
+            ],
+            "Average effect by group of predicted effect (GATES)": [
+                "按预测效应分组的平均效应（GATES）"
+            ],
+            "Best for BLP": [
+                "BLP 最优"
+            ],
+            "Best for GATES and CLAN": [
+                "GATES 与 CLAN 最优"
+            ],
+            "Best linear predictor of the effects": [
+                "效应的最佳线性预测"
+            ],
+            "Best linear predictor, sorted group effects and classification analysis": [
+                "最佳线性预测、排序后的分组效应与分类分析"
+            ],
+            "Bootstrap samples per split": [
+                "每次分割的自助法样本数"
+            ],
+            "CI lower": [
+                "置信区间下限"
+            ],
+            "CI upper": [
+                "置信区间上限"
+            ],
+            "Change of the effect per standard deviation of each moderator": [
+                "各调节变量每增加一个标准差时效应的变化"
+            ],
+            "Classical": [
+                "经典"
+            ],
+            "Classification analysis": [
+                "分类分析"
+            ],
+            "Coefficient plot": [
+                "系数图"
+            ],
+            "Confidence level (%)": [
+                "置信水平（%）"
+            ],
+            "Control group value": [
+                "控制组取值"
+            ],
+            "Control group value (blank = the first)": [
+                "控制组取值（留空 = 第一个值）"
+            ],
+            "Cost of treating a unit (outcome units)": [
+                "处理一个个体的成本（结果变量的单位）"
+            ],
+            "Covariate": [
+                "协变量"
+            ],
+            "Covariates": [
+                "协变量"
+            ],
+            "Cross-validation minimum": [
+                "交叉验证的最小值"
+            ],
+            "Data and setup guide": [
+                "数据与设置指南"
+            ],
+            "Difference": [
+                "差异"
+            ],
+            "Does ranking by predicted effect put the largest gains first?": [
+                "按预测效应排序，是否把最大的收益排在最前？"
+            ],
+            "Effect Profile": [
+                "效应剖面"
+            ],
+            "Effect Profile (CATE regression)": [
+                "效应剖面（CATE 回归）"
+            ],
+            "Effect of the treatment and how it changes with each moderator (per standard deviation)": [
+                "处理的效应，以及它随各调节变量的变化（每个标准差）"
+            ],
+            "Elastic net": [
+                "弹性网"
+            ],
+            "Estimate": [
+                "估计值"
+            ],
+            "Estimation": [
+                "估计"
+            ],
+            "Gain from treating the top share first (TOC)": [
+                "优先处理排名靠前比例时的收益（TOC）"
+            ],
+            "Group": [
+                "分组"
+            ],
+            "Group effects plot": [
+                "分组效应图"
+            ],
+            "Heterogeneity": [
+                "异质性"
+            ],
+            "Heterogeneous Effects": [
+                "异质性效应"
+            ],
+            "Heterogeneous Effects (BLP, GATES, CLAN)": [
+                "异质性效应（BLP、GATES、CLAN）"
+            ],
+            "Heterogeneous Treatment Effects Family": [
+                "异质性处理效应家族"
+            ],
+            "How the effect changes with each covariate": [
+                "效应如何随各协变量变化"
+            ],
+            "How well each learner predicts the effects": [
+                "各学习器对效应的预测效果如何"
+            ],
+            "Known propensity score (optional)": [
+                "已知的倾向得分（可选）"
+            ],
+            "Lambda (BLP)": [
+                "Lambda（BLP）"
+            ],
+            "Lambda-bar (GATES)": [
+                "Lambda-bar（GATES）"
+            ],
+            "Lasso and ridge penalty": [
+                "Lasso 与岭回归的惩罚参数"
+            ],
+            "Learner": [
+                "学习器"
+            ],
+            "Learners": [
+                "学习器"
+            ],
+            "Least affected": [
+                "受影响最小"
+            ],
+            "Linear regression": [
+                "线性回归"
+            ],
+            "Method notes": [
+                "方法说明"
+            ],
+            "Moderators (default: all covariates)": [
+                "调节变量（默认：全部协变量）"
+            ],
+            "Most affected": [
+                "受影响最大"
+            ],
+            "Notes": [
+                "说明"
+            ],
+            "Number of groups (GATES, CLAN)": [
+                "分组个数（GATES、CLAN）"
+            ],
+            "Number of sample splits": [
+                "样本分割次数"
+            ],
+            "One standard error above the minimum": [
+                "比最小值高一个标准误"
+            ],
+            "Outcome": [
+                "结果变量"
+            ],
+            "Output": [
+                "输出"
+            ],
+            "Output tables": [
+                "输出的表"
+            ],
+            "Priority Curve": [
+                "优先曲线"
+            ],
+            "Priority Curve (RATE)": [
+                "优先曲线（RATE）"
+            ],
+            "Priority curve plot": [
+                "优先曲线图"
+            ],
+            "Random forest": [
+                "随机森林"
+            ],
+            "Random seed": [
+                "随机种子"
+            ],
+            "Rank-weighted average treatment effects": [
+                "秩加权平均处理效应"
+            ],
+            "Ridge": [
+                "岭回归"
+            ],
+            "Robust (HC1)": [
+                "稳健（HC1）"
+            ],
+            "Robust (HC3)": [
+                "稳健（HC3）"
+            ],
+            "Share of the sample used for estimation": [
+                "用于估计的样本比例"
+            ],
+            "Share treated": [
+                "接受处理的比例"
+            ],
+            "Simulated, 2000 people randomized with probability 0.5 to control or treated: id, arm, age, female, income, baseline, edu, urban, hhsize, health, noise1, noise2 and the outcome y. The effect is 0.3 + 0.5 female - 0.4 baseline (average 0.55; 87% of people gain); the other covariates do not matter for the effect. Use for all analyses.": [
+                "模拟数据，2000 人以概率 0.5 随机分配到控制或处理：id、arm、age、female、income、baseline、edu、urban、hhsize、health、noise1、noise2 和结果变量 y。效应为 0.3 + 0.5 female − 0.4 baseline（平均 0.55；87% 的人受益），其他协变量与效应无关。用于所有分析。"
+            ],
+            "Simulated, 600 people randomized to control or treated: id, arm, x1, x2, x3 and the outcome y. The effect is 0.4 for everybody: no heterogeneity to find. Use to see what the tests show when there is none.": [
+                "模拟数据，600 人随机分配到控制或处理：id、arm、x1、x2、x3 和结果变量 y。每个人的效应都是 0.4：不存在可发现的异质性。用于观察不存在异质性时各检验的表现。"
+            ],
+            "Sort the group effects (monotonize)": [
+                "对分组效应排序（单调化）"
+            ],
+            "Standard errors": [
+                "标准误"
+            ],
+            "Std. error": [
+                "标准误"
+            ],
+            "Treatment (arms)": [
+                "处理（各组）"
+            ],
+            "Treatment Rule": [
+                "处理规则"
+            ],
+            "Treatment Rule Value": [
+                "处理规则的价值"
+            ],
+            "Treatment group value": [
+                "处理组取值"
+            ],
+            "Treatment group value (blank = the second)": [
+                "处理组取值（留空 = 第二个值）"
+            ],
+            "Treatment groups": [
+                "处理组"
+            ],
+            "Treatment operating characteristic": [
+                "处理的操作特征（TOC）"
+            ],
+            "Used for the profile": [
+                "用于剖面"
+            ],
+            "Used for the ranking": [
+                "用于排序"
+            ],
+            "Used for the rule": [
+                "用于规则"
+            ],
+            "Value of the rule: treat a unit if its predicted effect exceeds the cost": [
+                "规则的价值：当个体的预测效应超过成本时就处理它"
+            ],
+            "Value of treating the units with the largest predicted effect": [
+                "处理预测效应最大的个体的价值"
+            ],
+            "Who benefits from a treatment? Generic machine learning inference on heterogeneous effects in randomized experiments (best linear predictor, sorted group effects, classification analysis) and the value of a treatment rule that treats the units with the largest predicted effects.": [
+                "谁会从处理中受益？随机化实验中异质性效应的通用机器学习推断（最佳线性预测、排序后的分组效应、分类分析），以及处理预测效应最大的个体的规则的价值。"
+            ],
+            "Who is affected most: covariate means (CLAN)": [
+                "谁受影响最大：协变量均值（CLAN）"
+            ],
+            "The treatment needs at least two groups.": [
+                "处理至少需要两个组。"
+            ],
+            "The treatment has more than 12 groups.": [
+                "处理的组数超过 12 个。"
+            ],
+            "The control group value '%s' is not among the treatment values (%s).": [
+                "控制组取值“%s”不在处理的取值（%s）之中。"
+            ],
+            "The %s must be a numeric variable (set its type to Continuous in the Data tab).": [
+                "%s 必须是数值型变量（请在数据选项卡中把类型设为连续）。"
+            ],
+            "The %s has infinite values.": [
+                "%s 含有无穷大的值。"
+            ],
+            "The treatment group value must be one of the non-control values (%s).": [
+                "处理组的取值必须是非控制组取值（%s）之一。"
+            ],
+            "Select at least one covariate.": [
+                "请至少选择一个协变量。"
+            ],
+            "propensity score": [
+                "倾向得分"
+            ],
+            "outcome": [
+                "结果变量"
+            ],
+            "covariate": [
+                "协变量"
+            ],
+            "Select at least one learner.": [
+                "请至少选择一个学习器。"
+            ],
+            "A variable can sit in one box only.": [
+                "一个变量只能放在一个框中。"
+            ],
+            "Each group needs at least 20 units.": [
+                "每个组至少需要 20 个个体。"
+            ],
+            "The moderators must be among the covariates (not in the covariates: %s).": [
+                "调节变量必须在协变量之中（不在协变量中的有：%s）。"
+            ],
+            "No moderator column was found.": [
+                "没有找到调节变量所在的列。"
+            ],
+            "The random forest needs the ranger package.": [
+                "随机森林需要 ranger 包。"
+            ],
+            "Unknown learner.": [
+                "未知的学习器。"
+            ],
+            "The regressors of the second stage are collinear.": [
+                "第二阶段的回归元存在共线性。"
+            ],
+            "The proxy for the treatment effect has too little variation for this number of groups: use fewer groups.": [
+                "处理效应的代理变量变化太小，不足以分成这么多组；请减少组数。"
+            ],
+            "The propensity score must lie strictly between 0 and 1.": [
+                "倾向得分必须严格介于 0 和 1 之间。"
+            ],
+            "The number of groups must be between 2 and 10.": [
+                "分组个数必须在 2 到 10 之间。"
+            ],
+            "The sample is too small for this number of groups; use fewer groups.": [
+                "对这个组数来说样本太小；请减少组数。"
+            ],
+            "<p>Select the outcome, the treatment variable and the covariates that may change the effect to begin.</p>": [
+                "<p>请选择结果变量、处理变量和可能改变效应的协变量，以开始分析。</p>"
+            ],
+            "Lambda = (slope)^2 x variance of the predicted effects: how much of the heterogeneity the learner captures in the best linear predictor; lambda-bar = the same for the group effects. The learner with the largest value is used below (medians over the sample splits).": [
+                "Lambda =（斜率）^2 × 预测效应的方差：表示学习器在最佳线性预测中捕捉到了多少异质性；lambda-bar 是分组效应的同一指标。下面使用该值最大的学习器（各次样本分割的中位数）。"
+            ],
+            "Average effect of the treatment": [
+                "处理的平均效应"
+            ],
+            "Heterogeneity (slope on the predicted effect)": [
+                "异质性（对预测效应的斜率）"
+            ],
+            "Learner: %s. The slope is 1 if the predicted effects are right on average and 0 if they carry no information about who gains; the p-value tests no heterogeneity that the learner can predict. A large p-value does not prove that the effect is constant.": [
+                "学习器：%s。若预测效应平均而言正确，斜率为 1；若它们对谁受益毫无信息，斜率为 0。p 值检验的是学习器能够预测的异质性不存在；p 值大并不证明效应是常数。"
+            ],
+            "Group %d%s": [
+                "第 %d 组%s"
+            ],
+            " (least affected)": [
+                "（受影响最小）"
+            ],
+            " (most affected)": [
+                "（受影响最大）"
+            ],
+            "Group %d minus group 1": [
+                "第 %d 组 − 第 1 组"
+            ],
+            "Learner: %s. Units are sorted into %d groups by the predicted effect.%s": [
+                "学习器：%s。个体按预测效应分成 %d 组。%s"
+            ],
+            " The estimates are sorted so that they increase from group 1 to group K.": [
+                " 估计值已经过排序，从第 1 组到第 K 组递增。"
+            ],
+            "Means of the covariates in the least affected (group 1) and most affected (group %d) group, learner %s. Nominal variables appear as 0/1 indicators. Many covariates are compared, so single p-values need care.%s": [
+                "影响最小组（第 1 组）与影响最大组（第 %d 组）中协变量的均值，学习器 %s。名义变量以 0/1 指示变量的形式出现。比较的协变量很多，因此对单个 p 值需要谨慎。%s"
+            ],
+            " The heterogeneity test does not reject, so the groups may reflect noise in the predictions: read this table with caution.": [
+                " 异质性检验没有拒绝原假设，所以这些分组可能反映的是预测中的噪声：阅读此表时请谨慎。"
+            ],
+            "%d units (%d treated with '%s', %d control with '%s'); %d random splits, each estimating on %d%% of the sample and learning on the rest; estimates are medians over the splits, and p-values and intervals follow the adjustments of Chernozhukov et al. (2018).": [
+                "%d 个个体（%d 个处理组“%s”，%d 个控制组“%s”）；随机分割 %d 次，每次用样本的 %d%% 做估计，其余用于学习；估计值是各次分割的中位数，p 值和区间依照 Chernozhukov et al. (2018) 的调整。"
+            ],
+            "%d observation(s) with missing values were dropped.": [
+                "已剔除有缺失值的 %d 个观测。"
+            ],
+            "The probability of treatment is taken to be the share treated, %s.": [
+                "处理的概率取为处理组所占的比例 %s。"
+            ],
+            "Group of predicted effect (1 = lowest)": [
+                "预测效应的分组（1 = 最低）"
+            ],
+            "Average treatment effect": [
+                "平均处理效应"
+            ],
+            "Orange: average effect with its interval; dashed: no effect": [
+                "橙色：平均效应及其区间；虚线：无效应"
+            ],
+            "Gain from the rule compared with treating nobody": [
+                "与谁都不处理相比，规则的收益"
+            ],
+            "Gain from the rule compared with treating everybody": [
+                "与处理所有人相比，规则的收益"
+            ],
+            "Average effect of the treatment (for reference)": [
+                "处理的平均效应（供参考）"
+            ],
+            "Share of units the rule treats": [
+                "规则所处理的个体比例"
+            ],
+            "Learner: %s. Value in outcome units per unit of the population, net of the cost of %s per treated unit. The rule is learned on one part of the sample and evaluated with doubly robust scores on the other part; medians over %d splits.": [
+                "学习器：%s。以结果变量的单位表示的、总体中每个单位的价值，已扣除每处理一个个体的成本 %s。规则在样本的一部分上学习，并在另一部分上用双重稳健得分评估；取 %d 次分割的中位数。"
+            ],
+            "%d units (%d treated with '%s', %d control with '%s').": [
+                "%d 个个体（%d 个处理组“%s”，%d 个控制组“%s”）。"
+            ],
+            "Treating everybody would be worse than treating only the units with a large predicted effect.": [
+                "与其处理所有人，不如只处理预测效应较大的个体。"
+            ],
+            "<p>Select the outcome, the treatment variable and the covariates that may change the effect to begin. Moderators default to all covariates.</p>": [
+                "<p>请选择结果变量、处理变量和可能改变效应的协变量，以开始分析。调节变量默认为全部协变量。</p>"
+            ],
+            "Effect at the average of the moderators": [
+                "调节变量取平均值时的效应"
+            ],
+            "Change per standard deviation of %s": [
+                "%s 每增加一个标准差时的变化"
+            ],
+            "Learner: %s. The moderators are standardised (mean 0, standard deviation 1), so the first row is the average effect and each other row is how much the effect changes when that moderator rises by one standard deviation, the others held fixed in this linear approximation. It is a description of how the effect varies, not a causal effect of the moderator.": [
+                "学习器：%s。调节变量已标准化（均值 0，标准差 1），因此第一行是平均效应，其余各行是在这个线性近似下、其他变量固定时，该调节变量每增加一个标准差，效应的变化量。这是对效应如何变化的描述，不是调节变量的因果效应。"
+            ],
+            "%d units (%d treated with '%s', %d control with '%s'); %d random splits, each estimating on %d%% of the sample and learning on the rest; the regression of the doubly robust scores on the moderators is done on the estimation part and combined by medians, with the adjustments of Chernozhukov et al. (2018).": [
+                "%d 个个体（%d 个处理组“%s”，%d 个控制组“%s”）；随机分割 %d 次，每次用样本的 %d%% 做估计，其余用于学习；双重稳健得分对调节变量的回归在估计部分上进行，并取中位数合并，调整依照 Chernozhukov et al. (2018)。"
+            ],
+            "Many moderators are compared, so single p-values need care.": [
+                "比较的调节变量很多，因此对单个 p 值需要谨慎。"
+            ],
+            "Change of the effect per standard deviation of the moderator": [
+                "调节变量每增加一个标准差时效应的变化"
+            ],
+            "AUTOC (area under the TOC curve)": [
+                "AUTOC（TOC 曲线下的面积）"
+            ],
+            "Qini (weights the top ranks more)": [
+                "Qini（对靠前的排名赋予更大权重）"
+            ],
+            "Learner: %s. A positive value with a small p-value means that units ranked high by the predicted effect gain more than the average unit, so the ranking is useful for deciding whom to treat first; zero means the ranking is no better than a random order. The units are those of the estimation part of each split; medians over %d splits.": [
+                "学习器：%s。取值为正且 p 值很小，说明按预测效应排在前面的个体比平均个体获益更多，这样的排序对决定先处理谁有用；为零则说明排序并不比随机顺序更好。个体是每次分割中估计部分的个体；取 %d 次分割的中位数。"
+            ],
+            "TOC(q): the average effect of the top share q of the units (ranked by predicted effect) minus the average effect of all units. It is zero when everybody is included (q = 1).": [
+                "TOC(q)：按预测效应排序后排名前 q 比例的个体的平均效应，减去全体个体的平均效应。包含所有人时（q = 1）为零。"
+            ],
+            "%d units (%d treated with '%s', %d control with '%s'); %d random splits, %d bootstrap samples each for the standard errors; estimates are medians over the splits, and p-values and intervals follow the adjustments of Chernozhukov et al. (2018).": [
+                "%d 个个体（%d 个处理组“%s”，%d 个控制组“%s”）；随机分割 %d 次，标准误每次用 %d 个自助法样本；估计值是各次分割的中位数，p 值和区间依照 Chernozhukov et al. (2018) 的调整。"
+            ],
+            "Share of units treated first (highest predicted effect)": [
+                "优先处理的个体比例（预测效应最大的）"
+            ],
+            "TOC: gain over the average effect": [
+                "TOC：相对于平均效应的收益"
+            ],
+            "AUTOC %s; dashed: ranking no better than random": [
+                "AUTOC %s；虚线：不优于随机排序"
+            ],
+            "yes": [
+                "是"
+            ],
+            "<h3>Heterogeneous Effects: data and setup</h3>": [
+                "<h3>异质性效应：数据与设置</h3>"
+            ],
+            "<p>Asks whether the effect of a randomized treatment differs between people and who gains most. It needs one row per unit, a treatment variable with a control and a treated group, an outcome, and the baseline covariates that may change the effect (measured before the treatment).</p>": [
+                "<p>考察随机化处理的效应是否因人而异，以及谁获益最多。需要每个个体一行、含控制组和处理组的处理变量、结果变量，以及可能改变效应的基线协变量（在处理之前测量）。</p>"
+            ],
+            "<h4>Sample data: heterogeneity found</h4>": [
+                "<h4>示例数据：发现异质性</h4>"
+            ],
+            "<b>Simulated heterogeneous trial</b>": [
+                "<b>Simulated heterogeneous trial</b>"
+            ],
+            "arm (control group: control, treatment group: treated; leave both blank)": [
+                "arm（控制组：control，处理组：treated；两者都留空）"
+            ],
+            "age, female, income, baseline, edu, urban, hhsize, health, noise1, noise2": [
+                "age, female, income, baseline, edu, urban, hhsize, health, noise1, noise2"
+            ],
+            "Lasso": [
+                "Lasso"
+            ],
+            "<p>2000 people randomized with probability 0.5. The true effect is 0.3 + 0.5 female - 0.4 baseline: average 0.55, larger for women and for people with a low baseline. Expected: average effect 0.533 (s.e. 0.064, interval 0.392 to 0.677); slope on the predicted effect 0.972 (s.e. 0.140, interval 0.667 to 1.278, p &lt; .001); group effects rising from -0.120 (group 1) to 1.153 (group 5), the difference 1.271 (s.e. 0.200, interval 0.823 to 1.718); in the classification table female is 0.20 in the least and 0.85 in the most affected group (difference 0.655, p &lt; .001) and baseline 1.212 against -1.160 (difference -2.366, p &lt; .001), while the noise variables do not differ. With the random forest ticked as well, lasso is still the learner with the larger lambda (0.200 against 0.129).</p>": [
+                "<p>2000 人以概率 0.5 随机分配。真实效应为 0.3 + 0.5 female − 0.4 baseline：平均 0.55，对女性和 baseline 较低的人更大。预期结果：平均效应 0.533（标准误 0.064，区间 0.392 至 0.677）；对预测效应的斜率 0.972（标准误 0.140，区间 0.667 至 1.278，p &lt; .001）；分组效应从 -0.120（第 1 组）升到 1.153（第 5 组），差为 1.271（标准误 0.200，区间 0.823 至 1.718）；分类表中 female 在受影响最小组为 0.20、最大组为 0.85（差 0.655，p &lt; .001），baseline 为 1.212 对 -1.160（差 -2.366，p &lt; .001），噪声变量则没有差异。同时勾选随机森林时，lambda 较大的学习器仍是 lasso（0.200 对 0.129）。</p>"
+            ],
+            "<h4>Sample data: no heterogeneity</h4>": [
+                "<h4>示例数据：不存在异质性</h4>"
+            ],
+            "<b>Simulated homogeneous trial</b>": [
+                "<b>Simulated homogeneous trial</b>"
+            ],
+            "arm": [
+                "arm"
+            ],
+            "<p>The effect is 0.4 for everybody. Expected: average effect 0.479 (interval 0.219 to 0.736), slope on the predicted effect -0.336 (interval -2.162 to 1.610, p 0.979) and top minus bottom group difference 0.316 (p 0.523): no heterogeneity is found. In the classification table x1 appears to differ between the groups, but the groups are formed from noise in the predictions: read that table only when heterogeneity has been found.</p>": [
+                "<p>每个人的效应都是 0.4。预期结果：平均效应 0.479（区间 0.219 至 0.736），对预测效应的斜率 -0.336（区间 -2.162 至 1.610，p 0.979），最高组与最低组之差 0.316（p 0.523）：没有发现异质性。分类表中 x1 似乎在各组之间不同，但这些分组是由预测中的噪声形成的：只有在发现了异质性时才应阅读该表。</p>"
+            ],
+            "<h4>Reading the tables</h4><p>The <b>slope</b> in the first table tests whether the learner finds real heterogeneity; the group effects show how much the effect rises from the lowest to the highest predicted group; the last table shows who the most affected are. Heavy computations run many random sample splits: reduce the number of splits to try things out.</p>": [
+                "<h4>如何阅读表格</h4><p>第一个表中的<b>斜率</b>检验学习器是否发现了真实的异质性；分组效应显示从预测效应最低的组到最高的组，效应上升了多少；最后一个表显示受影响最大的是哪些人。计算量大的步骤要做许多次随机样本分割：试用时请减少分割次数。</p>"
+            ],
+            "<h3>Priority Curve: data and setup</h3>": [
+                "<h3>优先曲线：数据与设置</h3>"
+            ],
+            "<p>Asks whether treating first the units with the largest predicted effect really puts the largest gains first. The data are the same as for <i>Heterogeneous Effects</i>.</p>": [
+                "<p>考察优先处理预测效应最大的个体，是否真的把最大的收益排在最前。数据与<i>异质性效应</i>相同。</p>"
+            ],
+            "<h4>Sample data: a useful ranking</h4>": [
+                "<h4>示例数据：有用的排序</h4>"
+            ],
+            "<p>Expected: AUTOC 0.400 (s.e. 0.065, interval 0.252 to 0.547, p &lt; .001) and Qini 0.124 (s.e. 0.018, interval 0.084 to 0.165). The 10% of the units with the largest predicted effect gain 0.829 more than the average unit (interval 0.392 to 1.270), the top half 0.340 more, and the curve falls to zero when everybody is treated.</p>": [
+                "<p>预期结果：AUTOC 0.400（标准误 0.065，区间 0.252 至 0.547，p &lt; .001），Qini 0.124（标准误 0.018，区间 0.084 至 0.165）。预测效应最大的 10% 个体比平均个体多获益 0.829（区间 0.392 至 1.270），前一半多获益 0.340，并且当所有人都被处理时曲线降到零。</p>"
+            ],
+            "<p>Expected: AUTOC -0.052 (interval -0.323 to 0.202, p 1.000) and Qini -0.020 (p 0.890): the ranking is no better than a random order.</p>": [
+                "<p>预期结果：AUTOC -0.052（区间 -0.323 至 0.202，p 1.000），Qini -0.020（p 0.890）：排序并不比随机顺序更好。</p>"
+            ],
+            "<h3>Effect Profile: data and setup</h3>": [
+                "<h3>效应剖面：数据与设置</h3>"
+            ],
+            "<p>Describes how the treatment effect changes with each covariate: the doubly robust score of every unit (an unbiased, noisy measure of its own effect) is regressed on the covariates, which gives the best linear approximation of the conditional effect. It answers questions such as <i>by how much does the effect rise when baseline falls by one standard deviation</i>. The data are the same as for <i>Heterogeneous Effects</i>.</p>": [
+                "<p>描述处理效应如何随各协变量变化：把每个个体的双重稳健得分（对其自身效应的无偏但含噪声的度量）对协变量做回归，得到条件效应的最佳线性近似。它回答诸如<i>baseline 每下降一个标准差，效应会上升多少</i>这样的问题。数据与<i>异质性效应</i>相同。</p>"
+            ],
+            "<h4>Sample data</h4>": [
+                "<h4>示例数据</h4>"
+            ],
+            "leave empty (all covariates)": [
+                "留空（全部协变量）"
+            ],
+            "<p>The true effect is 0.3 + 0.5 female - 0.4 baseline; per standard deviation of the covariate that is +0.25 for female and -0.40 for baseline. Expected: effect at the average of the moderators 0.538 (s.e. 0.063, interval 0.395 to 0.678); female +0.234 (s.e. 0.063, p &lt; .001), baseline -0.410 (s.e. 0.064, p &lt; .001); the other eight moderators between -0.045 and +0.047, none significant. With only <i>female</i> and <i>baseline</i> as moderators (and covariates age, female, baseline, noise1): 0.544, +0.239 and -0.436.</p>": [
+                "<p>真实效应为 0.3 + 0.5 female − 0.4 baseline；按协变量的每个标准差计，female 为 +0.25，baseline 为 -0.40。预期结果：调节变量取平均值时的效应 0.538（标准误 0.063，区间 0.395 至 0.678）；female +0.234（标准误 0.063，p &lt; .001），baseline -0.410（标准误 0.064，p &lt; .001）；其余八个调节变量介于 -0.045 和 +0.047 之间，均不显著。若只把 <i>female</i> 和 <i>baseline</i> 作为调节变量（协变量为 age、female、baseline、noise1），结果为 0.544、+0.239 和 -0.436。</p>"
+            ],
+            "<h4>Data layout</h4><p>One row per unit. Moderators must be among the covariates (they are what the learners and the regression use); leave the box empty to use all covariates. Nominal moderators enter as 0/1 indicators and are standardised like the others.</p>": [
+                "<h4>数据格式</h4><p>每个个体一行。调节变量必须在协变量之中（学习器和回归使用的是协变量）；留空表示使用全部协变量。名义型调节变量以 0/1 指示变量的形式进入，并与其他变量一样被标准化。</p>"
+            ],
+            "<h3>Treatment Rule Value: data and setup</h3>": [
+                "<h3>处理规则的价值：数据与设置</h3>"
+            ],
+            "<p>Estimates how much better off the population would be if only the units whose predicted effect exceeds a cost were treated. The data are the same as for <i>Heterogeneous Effects</i>.</p>": [
+                "<p>估计如果只处理预测效应超过成本的个体，总体会改善多少。数据与<i>异质性效应</i>相同。</p>"
+            ],
+            "<p>Expected: the rule treats 87.6% of the units; the gain over treating nobody is 0.554 (s.e. 0.060, interval 0.418 to 0.691), the gain over treating everybody is 0.019 (interval -0.030 to 0.067, p 0.758): nearly everybody gains, so selecting hardly helps. The average effect is 0.531. Set the cost to 0.5: the rule then treats 54.5% of the units and the gain over treating everybody becomes 0.153 (interval 0.055 to 0.253).</p>": [
+                "<p>预期结果：该规则处理 87.6% 的个体；相对于谁都不处理的收益为 0.554（标准误 0.060，区间 0.418 至 0.691），相对于处理所有人的收益为 0.019（区间 -0.030 至 0.067，p 0.758）：几乎所有人都受益，所以进行筛选几乎没有帮助。平均效应为 0.531。把成本设为 0.5：规则处理 54.5% 的个体，相对于处理所有人的收益变为 0.153（区间 0.055 至 0.253）。</p>"
+            ],
+            "<h3>Heterogeneous Effects: method notes</h3>": [
+                "<h3>异质性效应：方法说明</h3>"
+            ],
+            "<h4>The idea</h4><p>Machine learning can predict who gains most, but its predictions are noisy and, used naively on the same data, give misleading inference. The generic approach of Chernozhukov, Demirer, Duflo and Fernandez-Val (2018) avoids this: split the sample at random into two halves; train the learner on one half, which gives a prediction of the outcome without treatment (B) and of the effect (S), then estimate on the other half. Because the treatment is randomized, the estimates are valid whatever the quality of the learner.</p>": [
+                "<h4>基本思路</h4><p>机器学习可以预测谁获益最多，但其预测含有噪声，若直接在同一数据上使用，会得到误导性的推断。Chernozhukov, Demirer, Duflo and Fernandez-Val (2018) 的通用方法避免了这一点：把样本随机分成两半，在一半上训练学习器，得到不处理时结果变量的预测（B）和效应的预测（S），再在另一半上做估计。由于处理是随机化的，无论学习器好坏，估计都是有效的。</p>"
+            ],
+            "<h4>What is estimated</h4><ul><li><b>Best linear predictor (BLP)</b>: a regression of the outcome on B and on the treatment and the treatment times the demeaned prediction S, weighted by 1/(p(1-p)). The first coefficient is the average effect; the second is the slope on the prediction. A slope of 1 means the predictions are right on average, 0 that they carry no information; a significant positive slope shows heterogeneity.</li>": [
+                "<h4>估计的内容</h4><ul><li><b>最佳线性预测（BLP）</b>：把结果变量对 B、处理以及处理与去均值后的预测 S 的乘积做回归，以 1/(p(1-p)) 加权。第一个系数是平均效应，第二个是对预测的斜率。斜率为 1 表示预测平均而言正确，为 0 表示预测不含信息；显著为正的斜率表明存在异质性。</li>"
+            ],
+            "<li><b>Sorted group average treatment effects (GATES)</b>: the average effect in groups formed by quantiles of S. A large and significant difference between the top and bottom groups shows who gains.</li>": [
+                "<li><b>排序后的分组平均处理效应（GATES）</b>：按 S 的分位数形成的各组中的平均效应。最高组与最低组之间存在大而显著的差异，就说明了谁会受益。</li>"
+            ],
+            "<li><b>Classification analysis (CLAN)</b>: the average covariates of the least and most affected groups, to describe who they are.</li></ul>": [
+                "<li><b>分类分析（CLAN）</b>：受影响最小组和最大组的协变量均值，用来描述这些人是谁。</li></ul>"
+            ],
+            "<h4>Splits and learners</h4><p>One split gives a result that depends on the luck of the split. The analysis is repeated for many random splits and combined: estimates by the median over splits, the p-value by twice the median p-value, and the confidence interval by the medians of the bounds of intervals with level 1 - alpha/2. This costs a little power but makes the inference valid for the whole procedure. With several learners, the one with the largest lambda (BLP) or lambda-bar (GATES, CLAN) is shown.</p>": [
+                "<h4>分割与学习器</h4><p>单次分割的结果取决于分割的运气。因此重复进行许多次随机分割并加以合并：估计值取各次分割的中位数，p 值取中位数 p 值的两倍，置信区间取水平为 1 − alpha/2 的各区间边界的中位数。这会损失一点功效，但使整个程序的推断有效。有多个学习器时，显示 lambda（BLP）或 lambda-bar（GATES、CLAN）最大的那个。</p>"
+            ],
+            "<h4>Limits</h4><p>Randomized experiments (or a known propensity score), a binary comparison and a continuous outcome. Covariates are used as given: add the transformations and interactions you think matter. Absence of significant heterogeneity does not mean a constant effect; it means the learner could not find a predictable difference at this sample size. The group effects are conditional on the predictions, which depend on the split. Second-stage results equal the R package GenericML on the same predictions; the learners and random numbers differ between packages, so complete results are close but not identical.</p>": [
+                "<h4>局限</h4><p>适用于随机化实验（或已知倾向得分）、二元比较和连续结果变量。协变量按给定的形式使用：请自行加入您认为重要的变换和交互项。没有发现显著的异质性并不意味着效应是常数，而是说明在这个样本量下学习器找不到可预测的差异。分组效应是以预测为条件的，而预测取决于分割。第二阶段的结果与在相同预测上运行的 R 包 GenericML 一致；各包的学习器和随机数不同，因此完整结果相近但不完全相同。</p>"
+            ],
+            "<h3>Priority Curve: method notes</h3>": [
+                "<h3>优先曲线：方法说明</h3>"
+            ],
+            "<h4>What it does</h4><p>Rank the units by the predicted effect, from the largest down. The <b>TOC curve</b> (treatment operating characteristic) shows, for each share q of the units treated first, how much more the top q gain on average than the average unit. If the ranking is informative the curve starts high and falls to zero at q = 1; if it is no better than random it stays near zero. The <b>AUTOC</b> is the area under the curve (the average of the TOC over all ranks) and the <b>Qini</b> weights the curve by q; both are zero for a random ranking and positive for a useful one (Yadlowsky et al., 2021).</p>": [
+                "<h4>功能</h4><p>按预测效应从大到小给个体排序。<b>TOC 曲线</b>（处理的操作特征）显示，对优先处理的个体比例 q，排名前 q 的个体平均比平均个体多获益多少。如果排序有信息，曲线起点高，并在 q = 1 时降到零；如果并不比随机更好，则一直靠近零。<b>AUTOC</b> 是曲线下的面积（所有排名上 TOC 的平均），<b>Qini</b> 是以 q 加权的曲线；对随机排序两者都为零，对有用的排序则为正（Yadlowsky et al., 2021）。</p>"
+            ],
+            "<h4>Estimation</h4><p>As in the other analyses of this module the learner is trained on one part of the sample and the curve is evaluated on the other part, with doubly robust scores (the difference of the predicted outcomes plus a correction using the realized outcome and the known assignment probability), so the estimates are valid whatever the quality of the learner. The point estimates equal grf::rank_average_treatment_effect. Standard errors come from a bootstrap of the evaluation units; results of many random splits are combined by medians with the adjustments of Chernozhukov et al. (2018).</p>": [
+                "<h4>估计</h4><p>与本模块的其他分析一样，学习器在样本的一部分上训练，曲线则在另一部分上用双重稳健得分（预测结果之差，加上利用实际结果和已知分配概率做的修正）来评估，因此无论学习器好坏，估计都是有效的。点估计与 grf::rank_average_treatment_effect 一致。标准误来自对评估个体的自助法；多次随机分割的结果取中位数合并，并采用 Chernozhukov et al. (2018) 的调整。</p>"
+            ],
+            "<h4>Limits</h4><p>AUTOC is a global measure: it can be positive with a ranking that is useful only for the top few percent, and the Qini gives more weight to those. The curve says nothing about costs; use <i>Treatment Rule Value</i> for a rule with a cost. Randomized experiments (or a known propensity score), a binary comparison and a continuous outcome.</p>": [
+                "<h4>局限</h4><p>AUTOC 是一个整体性的度量：即使排序只对最靠前的几个百分点有用，它也可能为正，而 Qini 给这些部分更大的权重。曲线对成本只字未提；对有成本的规则，请用<i>处理规则的价值</i>。适用于随机化实验（或已知倾向得分）、二元比较和连续结果变量。</p>"
+            ],
+            "<h3>Effect Profile: method notes</h3>": [
+                "<h3>效应剖面：方法说明</h3>"
+            ],
+            "<h4>What it does</h4><p>As in the other analyses of this module the learners are trained on one part of the sample and the estimation is done on the other. For each unit of the estimation part the <b>doubly robust score</b> (the difference of the predicted outcomes plus a correction using the realized outcome and the assignment probability) has the conditional effect as its expectation given the covariates, so regressing the scores on the moderators gives the best linear approximation of the conditional effect (Semenova and Chernozhukov, 2021), valid whatever the quality of the learners. The standard errors are robust (HC3).</p>": [
+                "<h4>功能</h4><p>与本模块的其他分析一样，学习器在样本的一部分上训练，估计在另一部分上进行。对估计部分的每个个体，其<b>双重稳健得分</b>（预测结果之差，加上利用实际结果和分配概率做的修正）在给定协变量时的期望就是条件效应，因此把得分对调节变量做回归，就得到条件效应的最佳线性近似（Semenova and Chernozhukov, 2021），无论学习器好坏都是有效的。标准误是稳健的（HC3）。</p>"
+            ],
+            "<h4>Reading the table</h4><ul><li>The moderators are standardised with the sample mean and standard deviation: the first row is the effect for a unit at the average of all moderators and every other row is the change of the effect per standard deviation of that moderator, holding the others fixed in the linear approximation.</li>": [
+                "<h4>如何阅读表格</h4><ul><li>调节变量用样本均值和标准差做了标准化：第一行是所有调节变量都取平均值的个体的效应，其余各行是在线性近似下、其他变量固定时，该调节变量每增加一个标准差，效应的变化量。</li>"
+            ],
+            "<li>A significant row says the effect varies with that variable; it does not say the variable causes the variation (it may stand for another one). Compare with <i>Heterogeneous Effects</i>: CLAN describes who is most affected without regression, this table gives marginal changes.</li>": [
+                "<li>某一行显著，说明效应随该变量而变化；但并不说明该变量是造成变化的原因（它可能代表另一个变量）。请与<i>异质性效应</i>比较：CLAN 不用回归就描述谁受影响最大，而本表给出边际变化。</li>"
+            ],
+            "<li>With many moderators some will look significant by chance; results of many random splits are combined with the conservative adjustments of the module (p-values twice the median).</li></ul>": [
+                "<li>调节变量很多时，有些会因偶然而显得显著；多次随机分割的结果采用本模块的保守调整（p 值取中位数的两倍）合并。</li></ul>"
+            ],
+            "<h4>Limits</h4><p>A linear approximation: it cannot show non-linear or interaction patterns (add squares or products as variables to explore them). Randomized experiments (or a known propensity score), a binary comparison and a continuous outcome. The regression of scores on the moderators equals grf::best_linear_projection on the same scores.</p>": [
+                "<h4>局限</h4><p>这是线性近似：它无法显示非线性或交互作用的模式（要探索它们，请把平方项或乘积项作为变量加入）。适用于随机化实验（或已知倾向得分）、二元比较和连续结果变量。得分对调节变量的回归，与对同一批得分使用 grf::best_linear_projection 的结果一致。</p>"
+            ],
+            "<h3>Treatment Rule Value: method notes</h3>": [
+                "<h3>处理规则的价值：方法说明</h3>"
+            ],
+            "<h4>What it does</h4><p>A treatment rule treats a unit when its predicted effect exceeds the cost of treating it. The value of the rule is its average effect on the outcome net of cost. The analysis learns the predicted effects on one half of the sample and evaluates the rule on the other half with doubly robust scores (the difference of the predicted outcomes plus a correction using the realized outcome and the known assignment probability), so the estimate is valid whatever the quality of the learner. It is repeated over random splits and combined by medians as in <i>Heterogeneous Effects</i>.</p>": [
+                "<h4>功能</h4><p>处理规则在个体的预测效应超过处理成本时处理该个体。规则的价值是扣除成本之后对结果变量的平均效应。本分析在样本的一半上学习预测效应，并在另一半上用双重稳健得分（预测结果之差，加上利用实际结果和已知分配概率做的修正）评估规则，因此无论学习器好坏，估计都是有效的。与<i>异质性效应</i>一样，它在多次随机分割上重复，并取中位数合并。</p>"
+            ],
+            "<h4>Reading the table</h4><p>The gain over treating nobody says whether the rule helps at all; the gain over treating everybody says whether being selective pays. If the treatment helps almost everybody, the second gain is near zero. The cost is in outcome units: with a positive cost, only units whose predicted effect exceeds it are treated.</p>": [
+                "<h4>如何阅读表格</h4><p>相对于谁都不处理的收益，说明规则究竟有没有帮助；相对于处理所有人的收益，说明有选择地处理是否划算。若处理几乎对所有人都有益，第二个收益就接近零。成本以结果变量的单位表示：成本为正时，只处理预测效应超过它的个体。</p>"
+            ],
+            "<h4>Limits</h4><p>The rule is not the optimal rule but one based on the learner's predictions of the effect; the value is estimated for the rule learned in each split. Treatment capacity limits and fairness constraints are not modelled. See also Kitagawa and Tetenov (2018) on empirical welfare maximization.</p>": [
+                "<h4>局限</h4><p>该规则并非最优规则，而是基于学习器对效应的预测得到的规则；价值是针对每次分割中学到的规则估计的。处理能力的限制和公平性约束没有纳入模型。关于经验福利最大化，另见 Kitagawa and Tetenov (2018)。</p>"
+            ],
+            "Field": [
+                "字段"
+            ],
+            "Set to": [
+                "设置为"
+            ],
+            "Dataset": [
+                "数据集"
+            ],
+            "Number of groups": [
+                "分组个数"
+            ],
+            "Moderators": [
+                "调节变量"
+            ],
+            "Cost of treating a unit": [
+                "处理一个个体的成本"
+            ],
+            "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Heterogeneous Treatment Effects Family; the library lists each data set by the bold name below.</i></p>": [
+                "<p><i>示例数据请从 文件 &gt; 打开 &gt; 数据库 &gt; Heterogeneous Treatment Effects Family 中打开；库中各数据集以下面的粗体名称列出。</i></p>"
+            ],
+            "Elastic net (alpha 0.5)": [
+                "弹性网（alpha 0.5）"
+            ]
+        }
+    }
+}
