@@ -57,6 +57,8 @@ analyses:
     menuSubtitle: Value of treating the units with the largest predicted effect
     ns: hetfamily
     category: analyses
+menuIcons:
+  Heterogeneity: icons/hetfamily.svg
 usesNative: true
 minApp: 1.0.8
 
